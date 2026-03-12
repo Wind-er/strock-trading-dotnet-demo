@@ -1,0 +1,17 @@
+一个股票交易可能流程
+Trader 下单
+     ↓
+  
+API Gateway
+     ↓
+Order Service
+     ↓
+Risk Check
+     ↓
+Trade Execution
+     ↓
+Kafka Event
+     ↓
+Settlement Service
+     ↓
+Database
