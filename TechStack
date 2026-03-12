@@ -1,0 +1,29 @@
+企业标准 .NET 微服务技术栈
+Backend
+ASP.NET Core
+
+Architecture
+Clean Architecture
+DDD
+CQRS
+
+Database
+SQL Server / PostgreSQL
+
+ORM
+Entity Framework Core / Dapper
+
+Cache
+Redis
+
+Messaging
+Kafka / RabbitMQ
+
+Resilience
+Polly
+
+Gateway
+Ocelot
+
+Deployment
+Docker + Kubernetes
